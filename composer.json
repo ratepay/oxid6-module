@@ -4,7 +4,7 @@
   "type": "oxideshop-module",
   "keywords": ["oxid", "modules", "eShop", "payment"],
   "homepage": "https://www.ratepay.com/",
-  "version": "6.2.5",
+  "version": "6.2.6",
   "license": "MIT",
   "extra": {
     "oxideshop": {
@@ -17,7 +17,7 @@
     "lib-openssl": ">=1.0.1",
     "ext-curl": "*",
     "ext-openssl": "*",
-    "ratepay/php-library": "^1.3.0"
+    "ratepay/php-library": "^2.0.2"
   },
   "autoload": {
     "psr-4": {
